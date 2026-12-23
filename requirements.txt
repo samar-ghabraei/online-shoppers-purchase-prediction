@@ -1,0 +1,11 @@
+pandas
+numpy
+matplotlib
+seaborn
+scipy
+scikit-learn
+imbalanced-learn
+statsmodels
+prettytable
+jupyterlab
+openpyxl

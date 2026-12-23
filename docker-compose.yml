@@ -1,0 +1,10 @@
+services:
+  python-app:
+    image: iran-mortality-data-analysis-python-app:latest
+    container_name: online-shoppers-python
+    ports:
+      - "8889:8888"
+    volumes:
+      - .:/workspace
+    working_dir: /workspace
+    command: tail -f /dev/null
